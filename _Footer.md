@@ -1,1 +1,1 @@
-Fuente: `docs/` del repositorio · commit cb78c01.
+Fuente: `docs/` del repositorio · commit 3a05ea2.
