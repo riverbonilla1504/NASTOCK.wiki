@@ -36,7 +36,7 @@ gratuitas (solo se pagan las IAs) para probar si el enfoque funciona.
 | 01 | [Visión y alcance](01-vision-y-alcance) | Qué problema resolvemos, qué entra en el MVP y qué no |
 | 02 | [Lógica de negocio](02-logica-de-negocio) | Bolsillos, cupos, aportes, ganancias, pérdidas, rebalanceo, reglas de riesgo, parámetros |
 | 03 | [Roles y permisos](03-roles-y-permisos) | Qué puede hacer y qué ve cada rol, y cómo se hace cumplir |
-| 04 | [Autenticación y OAuth](04-autenticacion-oauth) | Google Workspace, invitaciones, sesiones, suspensión |
+| 04 | [Autenticación y OAuth](04-autenticacion-oauth) | Cuenta de Google (Gmail), invitaciones, sesiones, suspensión |
 | 05 | [Arquitectura](05-arquitectura) | Componentes, conexiones, Supabase gratuito, entornos, estructura del repositorio |
 | 06 | [Modelo de datos](06-modelo-de-datos) | Tablas, libro contable, RLS, funciones RPC, códigos de error |
 | 07 | [Agente de IA](07-agente-ia) | IA principal + DeepSeek + JEV: qué ve cada uno, cómo se decide y se explica |
