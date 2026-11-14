@@ -18,4 +18,6 @@
 - [15 Calidad, pruebas y CI/CD](15-calidad-pruebas-y-ci-cd)
 - [16 Arranque del repositorio](16-arranque-del-repositorio)
 - [17 Mapa de módulos](17-mapa-de-modulos)
+- [18 Estado y traspaso](18-estado-y-traspaso)
+- [19 Registro de pruebas](19-registro-de-pruebas)
 - [· Errores conocidos](errores-conocidos)
